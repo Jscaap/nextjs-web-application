@@ -30,3 +30,46 @@ body {
     margin-top: 4px;
     color: black;
 }
+
+/* projects list page */
+.box{
+    background-color: #f7f7f7;
+}
+
+.project-box{
+    border: 2px solid #c0b0ff;
+    border-radius: 30px;
+    color: black;
+    margin: 10px;
+}
+
+.project-title{
+    font-size: 20px;
+    color: #977DFF;
+}
+
+.add-project-button{
+    background-color: #977DFF;
+    border-radius: 30px;
+    color: white;
+}
+
+.input, .textarea{
+    background-color: white;
+}
+
+.add-project-title{
+    color: black;
+}
+
+.label{
+    color: #c0b0ff;
+}
+
+.input::placeholder{
+    color: black;
+}
+
+.textarea::placeholder{
+    color: black;
+}
