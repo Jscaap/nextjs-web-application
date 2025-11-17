@@ -1,7 +1,32 @@
+
 @import "bulma/css/bulma.min.css";
 
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
+}
+
+.my-navbar {
+    background-color: #977DFF !important; 
+}
+
+.my-sidebar {
+    background-color: #F7F7F7;
+    border-right: 1px solid #ddd;
+}
+
+.my-aside{
+    background-color: #977DFF !important; 
+    color: white;
+}
+
+.menu-label{
+    color: white;
+}
+
+.menu-list a{
+    background-color: #c0b0ff !important; 
+    margin-top: 4px;
+    color: black;
 }
