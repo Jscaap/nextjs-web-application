@@ -1,6 +1,7 @@
 
 @import "bulma/css/bulma.min.css";
 
+/* general styling */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -33,6 +34,21 @@ body {
     background-color: #c0b0ff !important; 
     margin-top: 4px;
     color: black;
+}
+
+/* users page */
+.table{
+    background-color: #eae5fd !important;
+    border-radius: 10px;
+    color: black;
+}
+
+.users-summary-box {
+  border-radius: 12px;
+}
+
+.users-table-wrapper {
+  border-radius: 12px;
 }
 
 /* projects list page */
