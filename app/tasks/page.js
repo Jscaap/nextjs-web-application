@@ -79,14 +79,14 @@ export default function TasksPage() {
 
                             {/* Due Date */}
                             {task.due_date && (
-                                <p className="is-size-7 mt-2">
+                                <p className="is-size-7 mt-2 has-text-black">
                                     <strong>Due:</strong> {task.due_date}
                                 </p>
                             )}
 
                             {/* Created */}
                             {task.created?.human && (
-                                <p className="is-size-7 has-text-grey">
+                                <p className="is-size-7 has-text-black">
                                     Created: {task.created.human}
                                 </p>
                             )}

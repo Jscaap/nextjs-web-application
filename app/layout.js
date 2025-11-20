@@ -47,16 +47,6 @@ export default function RootLayout({ children }) {
                                 Tasks
                             </Link>
                         </div>
-
-                        <div className="navbar-end">
-                            <div className="navbar-item">
-                                <div className="buttons">
-                                    <span className="tag is-info is-light">
-                                        Demo User
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </nav>
 

@@ -11,6 +11,10 @@ body {
     background-color: #977DFF !important; 
 }
 
+.navbar-item{
+    color: white;
+}
+
 .my-sidebar {
     background-color: #F7F7F7;
     border-right: 1px solid #ddd;
