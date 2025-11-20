@@ -30,8 +30,8 @@ export default function NewProjectPage() {
     };
 
     return (
-        <div className="new-project-page">
-            <h1 className="add-project-title title is-3 mb-4">Add New Project</h1>
+        <div className="new-project-page p-6">
+            <h1 className="project-title is-3">Add New Project</h1>
 
             {error && (
                 <div className="notification is-danger is-light">

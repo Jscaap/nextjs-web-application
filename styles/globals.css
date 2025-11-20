@@ -58,12 +58,8 @@ body {
     background-color: white;
 }
 
-.add-project-title{
-    color: black;
-}
-
 .label{
-    color: #c0b0ff;
+    color: black;
 }
 
 .input::placeholder{
