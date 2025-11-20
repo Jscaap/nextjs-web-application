@@ -109,6 +109,9 @@ export default function RootLayout({ children }) {
                                             <Link href="/tasks/projects">
                                                 Project Tasks
                                             </Link>
+                                            <Link href="/tasks/new">
+                                                + New Task
+                                            </Link>
                                         </li>
                                     </ul>
 
