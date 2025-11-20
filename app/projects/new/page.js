@@ -63,7 +63,6 @@ export default function NewProjectPage() {
                         <input
                             className="input"
                             type="text"
-                            placeholder="Enter a project name"
                             value={form.name}
                             onChange={(e) =>
                                 setForm({ ...form, name: e.target.value })
@@ -79,7 +78,6 @@ export default function NewProjectPage() {
                     <div className="control">
                         <textarea
                             className="textarea"
-                            placeholder="Describe the project (optional)"
                             value={form.description}
                             onChange={(e) =>
                                 setForm({
