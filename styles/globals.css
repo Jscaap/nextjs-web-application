@@ -73,3 +73,20 @@ body {
 .textarea::placeholder{
     color: black;
 }
+
+/* tasks page */
+.label-select{
+    color: black;
+}
+
+select{
+    background:#3d3c3c !important;
+}
+
+select option[value=""]{
+  color: black !important;
+}
+
+.title-task-for{
+    color: black;
+}
