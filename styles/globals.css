@@ -91,6 +91,35 @@ body {
     color: black;
 }
 
+.project-box .box {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* action buttons styling */
+.project-actions {
+    margin-top: auto; 
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.view-btn {
+    background: #8cd3ff;
+    color: #000;
+}
+
+.edit-btn {
+    background: #f0b83a;
+    color: #000;
+}
+
+.delete-btn {
+    background: #e55b72;
+    color: #fff;
+}
+
 /* projects list page */
 
 

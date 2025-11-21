@@ -61,17 +61,24 @@ export default function ProjectsPage() {
                                 {project.description || "No description"}
                             </p>
 
-                            <div className="buttons">
+                            <div className="project-actions is-flex is-justify-content-space-between mt-auto">
+                                <Link
+                                    href={`/projects/${project.id}`}
+                                    className="button is-small view-btn"
+                                >
+                                    View
+                                </Link>
+
                                 <Link
                                     href={`/projects/${project.id}/edit`}
-                                    className="button is-small is-warning"
+                                    className="button is-small edit-btn"
                                 >
                                     Edit
                                 </Link>
 
                                 <button
                                     onClick={() => handleDelete(project.id)}
-                                    className="button is-small is-danger"
+                                    className="button is-small delete-btn"
                                 >
                                     Delete
                                 </button>
