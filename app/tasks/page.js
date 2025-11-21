@@ -92,17 +92,24 @@ export default function TasksPage() {
                             )}
 
                             {/* Buttons */}
-                            <div className="buttons mt-3">
+                            <div className="task-actions buttons is-flex is-justify-content-space-between">
+                                <Link
+                                    href={`/tasks/${task.id}`}
+                                    className="button is-small view-btn"
+                                >
+                                    View
+                                </Link>
+
                                 <Link
                                     href={`/tasks/${task.id}/edit`}
-                                    className="button is-small is-warning"
+                                    className="button is-small edit-btn"
                                 >
                                     Edit
                                 </Link>
 
                                 <button
                                     onClick={() => handleDelete(task.id)}
-                                    className="button is-small is-danger"
+                                    className="button is-small delete-btn"
                                 >
                                     Delete
                                 </button>

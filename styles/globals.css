@@ -144,3 +144,15 @@ select option[value=""]{
 strong{
     color: black;
 }
+
+.task-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Push the task actions row to the bottom of the card */
+.task-actions {
+  margin-top: auto;          /* pushes buttons to the bottom */
+  gap: 0.5rem;
+}
