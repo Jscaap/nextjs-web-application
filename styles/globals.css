@@ -8,32 +8,266 @@ body {
     padding: 0;
 }
 
-.my-navbar {
-    background-color: #977DFF !important; 
+/* app shell */
+.app-body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #f4ecff 0%, #f5f7ff 40%, #eef1ff 100%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-.navbar-item{
-    color: white;
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-.my-sidebar {
-    background-color: #F7F7F7;
-    border-right: 1px solid #ddd;
+/* top bar */
+.app-main {
+    flex: 1;
+    display: flex;
+    padding: 1.5rem 1.5rem 0;
+    gap: 1.5rem;
+    align-items: flex-start;   
 }
 
-.my-aside{
-    background-color: #977DFF !important; 
-    color: white;
-}
-
-.menu-label{
-    color: white;
-}
-
-.menu-list a{
-    background-color: #c0b0ff !important; 
-    margin-top: 4px;
+.app-topbar-title-link .app-topbar-title{
     color: black;
+    transition: 0.2s ease;
+}
+
+.app-topbar-title-link:hover .app-topbar-title {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* left sidebar */
+.app-sidebar {
+    width: 220px; 
+    background: linear-gradient(180deg, #7b61ff, #a855f7);
+    border-radius: 2rem;
+    padding: 1.8rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    box-shadow: 0 18px 45px rgba(89, 76, 255, 0.4);
+    height: calc(100vh - 3rem); 
+    position: sticky;
+    top: 1.5rem;                
+}
+
+.sidebar-nav {
+    width: 100%;
+    display: block;   
+}
+
+.sidebar-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.sidebar-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ede9ff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    background: transparent;
+    transition: background 0.2s ease, transform 0.1s ease, color 0.2s ease;
+}
+
+.sidebar-icon:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.sidebar-icon.is-active {
+    background: #ffffff;
+    color: #7b61ff;
+}
+
+/* linka inaide sidebar */
+.sidebar-quicklinks {
+    margin-top: 2rem;
+    width: 100%;
+    color: #f5f3ff;
+}
+
+.sidebar-quick-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    opacity: 0.7;
+    margin-bottom: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+.sidebar-quicklinks ul {
+    list-style: none;
+    padding-left: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.sidebar-quicklinks a {
+    font-size: 0.78rem;
+    text-decoration: none;
+    color: #ede9ff;
+    opacity: 0.95;
+    transition: opacity 0.2s ease;
+}
+
+.sidebar-quicklinks a:hover {
+    opacity: 1;
+    color: #ffffff;
+}
+
+.sidebar-link-block {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2); 
+    border: 0.2px solid #fff;              
+    backdrop-filter: blur(6px); 
+}
+
+.sidebar-link-block:hover {
+    background: rgba(255, 255, 255, 0.3); 
+}
+
+
+/* content area */
+.app-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* app top bar */
+.app-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.app-topbar-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9ca3af;
+    margin-bottom: 0.25rem;
+}
+
+.app-topbar-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.app-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.app-search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ffffff;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    box-shadow: 0 6px 18px rgba(148, 163, 184, 0.3);
+}
+
+.app-search-icon {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.app-search-input {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    font-size: 0.85rem;
+}
+
+.app-search-input::placeholder {
+    color: #9ca3af;
+}
+
+.app-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: #fde7f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: #db2777;
+    font-size: 0.9rem;
+}
+
+/* app main */
+.app-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2.3fr) minmax(260px, 1fr);
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.app-grid-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.app-grid-side {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* overview card */
+.overview-card {
+    background: radial-gradient(circle at top left, #8b5cf6 0%, #5b21ff 40%, #4338ca 100%);
+    border-radius: 1.7rem;
+    border: none;
+    padding: 1.6rem 1.8rem;
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.45);
+}
+
+.main-content-card {
+    border-radius: 1.7rem;
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 12px 30px rgba(148, 163, 184, 0.35);
+}
+
+/* footer */
+.app-footer {
+    border-top: none;
+    background: transparent;
+    padding-top: 0.5rem;
+    padding-bottom: 1.5rem;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.box.overview-card,
+.box.main-content-card,
+.box.side-card {
+    box-shadow: none;
 }
 
 /* users page */
@@ -44,11 +278,11 @@ body {
 }
 
 .users-summary-box {
-  border-radius: 12px;
+    border-radius: 12px;
 }
 
 .users-table-wrapper {
-  border-radius: 12px;
+    border-radius: 12px;
 }
 
 /* projects list page */
@@ -120,10 +354,6 @@ body {
     color: #fff;
 }
 
-/* projects list page */
-
-
-
 /* tasks page */
 .label-select{
     color: black;
@@ -134,7 +364,7 @@ select{
 }
 
 select option[value=""]{
-  color: black !important;
+    color: black !important;
 }
 
 .title-task-for{
@@ -146,13 +376,12 @@ strong{
 }
 
 .task-card {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
-/* Push the task actions row to the bottom of the card */
 .task-actions {
-  margin-top: auto;          /* pushes buttons to the bottom */
-  gap: 0.5rem;
+    margin-top: auto;          
+    gap: 0.5rem;
 }
