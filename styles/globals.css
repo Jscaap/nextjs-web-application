@@ -153,11 +153,21 @@ body {
 
 /* app top bar */
 .app-topbar {
+    position: sticky;
+    top: 0;                    
+    z-index: 50;              
+    background: rgba(255, 255, 255, 0.75); 
+    border-radius: 20px;
+    backdrop-filter: blur(8px); 
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
+
 
 .app-topbar-label {
     font-size: 0.75rem;
@@ -268,6 +278,88 @@ body {
 .box.main-content-card,
 .box.side-card {
     box-shadow: none;
+}
+
+/* dashboard home page */
+.dashboard-home {
+    padding: 2rem;
+}
+
+.dashboard-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #4c3aff;
+    margin-bottom: 0.3rem;
+}
+
+.dashboard-subtitle {
+    font-size: 1rem;
+    color: #6b6b6b;
+    margin-bottom: 2rem;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 1.8rem;
+    margin-top: 1.5rem;
+}
+
+.dash-card {
+    min-height: 180px;
+    border-radius: 20px;
+    padding: 1.6rem;
+    color: white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dash-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.4rem;
+}
+
+.dash-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-bottom: 1.2rem;
+}
+
+.dash-btn {
+    background: rgba(255,255,255,0.3);
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s ease-in-out;
+}
+
+.dash-btn:hover {
+    background: rgba(255,255,255,0.5);
+    transform: translateY(-2px);
+}
+
+.dash-purple {
+    background: linear-gradient(135deg, #6e39ff 0%, #a17bff 100%);
+}
+
+.dash-pink {
+    background: linear-gradient(135deg, #ff6a88 0%, #ff99ac 100%);
+}
+
+.dash-blue {
+    background: linear-gradient(135deg, #4fc3ff 0%, #52a0ff 100%);
+}
+
+.dash-orange {
+    background: linear-gradient(135deg, #ffb65e 0%, #ff8d42 100%);
+}
+
+.dash-green {
+    background: linear-gradient(135deg, #4ade80, #22c55e);
 }
 
 /* users page */

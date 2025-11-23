@@ -46,7 +46,7 @@ export default function RootLayout({ children }) {
                         {/* MAIN CONTENT AREA */}
                         <div className="app-content">
                             {/* TOP BAR */}
-                            <header className="app-topbar">
+                            <header className="app-topbar px-5">
                                 <div>
                                     <Link href="/" className="app-topbar-title-link">
                                         <h1 className="app-topbar-title">Dashboard</h1>
@@ -71,7 +71,7 @@ export default function RootLayout({ children }) {
 
                             {/* MAIN CONTENT */}
                             <main className="app-grid-main">
-                                <section className="box overview-card">
+                                <section className="overview-card">
                                     <p className="is-size-7 has-text-white-bis mb-2">
                                         Overview
                                     </p>
