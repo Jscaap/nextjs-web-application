@@ -46,7 +46,7 @@ export default function RootLayout({ children }) {
                         {/* MAIN CONTENT AREA */}
                         <div className="app-content">
                             {/* TOP BAR */}
-                            <header className="app-topbar px-5">
+                            <header className="app-topbar pl-5 pr-5">
                                 <div>
                                     <Link href="/" className="app-topbar-title-link">
                                         <h1 className="app-topbar-title">Dashboard</h1>
