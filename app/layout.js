@@ -32,6 +32,7 @@ export default function RootLayout({ children }) {
 
                                         <p className="sidebar-quick-title mt-3">Checklist</p>
                                         <li><Link href="/checklist-items" className="sidebar-link-block">Checklist Items</Link></li>
+                                        <li><Link href="/checklist-items/new" className="sidebar-link-block">+ New Checklist Items</Link></li>
 
                                         <p className="sidebar-quick-title mt-3">Milestones</p>
                                         <li><Link href="/" className="sidebar-link-block">All Milestones</Link></li>
