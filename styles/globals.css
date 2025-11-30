@@ -477,3 +477,132 @@ strong{
     margin-top: auto;          
     gap: 0.5rem;
 }
+
+/* MOBILE STYLES */
+@media (max-width: 768px) {
+    .app-main {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+        align-items: stretch;
+    }
+
+    .app-sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        top: auto;
+        border-radius: 1.25rem;
+        padding: 1.2rem 1rem;
+    }
+
+    .sidebar-quicklinks ul {
+        gap: 0.25rem;
+    }
+
+    .sidebar-link-block {
+        padding: 0.4rem 0.6rem;
+        border-radius: 10px;
+        font-size: 0.75rem;
+    }
+
+    .app-content {
+        width: 100%;
+    }
+
+    .app-topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .app-topbar-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.5rem;
+    }
+
+    .app-search {
+        flex: 1;
+    }
+
+    .app-search-input {
+        width: 100%;
+    }
+
+    .app-grid-main {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-card {
+        margin-bottom: 0.5rem;
+    }
+
+    .app-footer {
+        padding: 1rem 1.25rem;
+    }
+    
+}
+/* MOBILE & TABLET RESPONSIVE */
+
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.4rem;
+    }
+
+    .dashboard-title {
+        font-size: 1.8rem;
+    }
+
+    .dashboard-subtitle {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .dashboard-home {
+        padding: 1.2rem;
+    }
+
+    .dashboard-title {
+        font-size: 1.6rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .dashboard-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 1.4rem;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr; 
+        gap: 1.2rem;
+        margin-top: 1rem;
+    }
+
+    .dash-card {
+        min-height: 150px;
+        padding: 1.2rem;
+        border-radius: 16px;
+    }
+
+    .dash-card h2 {
+        font-size: 1.25rem;
+    }
+
+    .dash-card p {
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    .dash-btn {
+        padding: 0.5rem 0.9rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+    }
+}
+
